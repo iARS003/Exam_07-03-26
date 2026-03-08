@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;Customer.java&apos; to &apos;Program4/src/main/java/Question4.Program4.modules&apos;&#x0D;&#x0A;- Original project: &apos;Program2&apos;&#x0D;&#x0A;- Destination element: &apos;Program4/src/main/java/Question4.Program4.modules&apos;&#x0D;&#x0A;- Original element: &apos;Question2.Program2.modules.Customer.java&apos;" description="Copy compilation unit" destination="=Program4/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;Question4.Program4.modules" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;Question2.Program2.modules{Customer.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1772928251896" units="1" version="1.0"/>
+</session>

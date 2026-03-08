@@ -1,0 +1,6 @@
+INDEX VERSION 1.134+D:\Training\Exam_07_03_26\.metadata\.plugins\org.eclipse.jdt.core
+2275433994.index
+626074587.index
+1865797976.index
+514396080.index
+4157254277.index
