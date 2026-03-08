@@ -40,12 +40,12 @@ public class CustomerDAOImpl
 	        et.commit();
     }
 
-	public Customer fetchCustomerById(int id) 
+	public Customer fetchCustomer_Id(int id) 
 	{
         return em.find(Customer.class, id);
 	}
 
-    public List<Customer> fetchAllCustomers() 
+    public List<Customer> fetchCustomers() 
     {
         return em.createQuery("from Customer", Customer.class).getResultList();
     }

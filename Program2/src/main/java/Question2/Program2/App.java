@@ -16,27 +16,27 @@ public class App
     {
         EntityManagerFactory emf = Persistence.createEntityManagerFactory("exam_07-03-26");
         EntityManager em = emf.createEntityManager();
-        CustomerDAOImpl customerDAO = new CustomerDAOImpl(em);
-        OrderDAOImpl orderDAO = new OrderDAOImpl(em);
+        CustomerDAOImpl c_DAO = new CustomerDAOImpl(em);
+        OrderDAOImpl o_DAO = new OrderDAOImpl(em);
 
         Customer c = new Customer(1,"Abc","abc@gmail.com","Male",123456,LocalDate.of(2026,3,7));
         Order o = new Order(101,"112233","IPhone",1,150000,LocalDate.of(2026,2,25));
         c.setOrder(o);
         o.setCustomer(c);
-        customerDAO.insertCustomer(c);
+        c_DAO.insertCustomer(c);
 
-        Customer customer = customerDAO.fetchCustomerById(1);
+        Customer customer = c_DAO.fetchCustomer_Id(1);
         System.out.println(customer);
 
-        List<Customer> list = customerDAO.fetchAllCustomers();
+        List<Customer> list = c_DAO.fetchCustomers();
         list.forEach(System.out::println);
 
         o.setPrice(140000);
-        orderDAO.updateOrder(o);
+        o_DAO.updateOrder(o);
 
-        Order order = orderDAO.fetchOrderById(101);
+        Order order = o_DAO.fetchOrder_Id(101);
         System.out.println(order);
 
-        customerDAO.deleteCustomer(1);
+        c_DAO.deleteCustomer(1);
     }
 }

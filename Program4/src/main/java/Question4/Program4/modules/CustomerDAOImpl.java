@@ -10,7 +10,7 @@ public class CustomerDAOImpl
     {
         this.em = em;
     }
-    public Customer fetchCustomerByEmail(String email) 
+    public Customer fetchCustomer_Email(String email) 
     {
         TypedQuery<Customer> query = em.createQuery("SELECT c FROM Customer c WHERE c.email = :email", Customer.class);
         query.setParameter("email", email);

@@ -12,9 +12,9 @@ public class App
     {
         EntityManagerFactory emf = Persistence.createEntityManagerFactory("exam_07-03-26");
         EntityManager em = emf.createEntityManager();
-        CustomerDAOImpl dao = new CustomerDAOImpl(em);
-        Customer customer = dao.fetchCustomerByEmail("abc@gmail.com");
-        System.out.println(customer);
+        CustomerDAOImpl c_DAO = new CustomerDAOImpl(em);
+        Customer c = c_DAO.fetchCustomer_Email("abc@gmail.com");
+        System.out.println(c);
 
         em.close();
         emf.close();

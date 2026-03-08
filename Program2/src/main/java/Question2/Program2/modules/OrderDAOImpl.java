@@ -19,7 +19,7 @@ public class OrderDAOImpl
         et.commit();
     }
 
-    public Order fetchOrderById(int id) 
+    public Order fetchOrder_Id(int id) 
     {
         return em.find(Order.class, id);
     }

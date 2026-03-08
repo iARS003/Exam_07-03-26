@@ -2,7 +2,7 @@ package Program3;
 
 class Solution 
 {
-    public int numIslands(char[][] grid) 
+    public int islands(char[][] grid) 
     {
         int count = 0;
         for(int i = 0; i < grid.length; i++) 
@@ -43,7 +43,7 @@ public class NumberOfIslands
 			};
 
         Solution obj = new Solution();
-        int result = obj.numIslands(grid);
+        int result = obj.islands(grid);
         System.out.println("Number of Islands: " + result);
 	}
 }
